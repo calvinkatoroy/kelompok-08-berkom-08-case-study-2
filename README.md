@@ -4,12 +4,11 @@ Sistem Informasi Ketersediaan Meja Kantin: Studi Kasus 2, Mata Kuliah Berpikir K
 
 ## Buka di Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/calvinkatoroy/kelompok-08-berkom-08-case-study-2/blob/main/Kelompok_kelas.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/calvinkatoroy/kelompok-08-berkom-08-case-study-2/blob/main/Kelompok%2008_kelas%2008.ipynb)
 
 ## Isi Repo
 
-- `Kelompok_kelas.ipynb` — notebook untuk dikumpulkan (dijalankan di Colab).
-- `studi_kasus_2_kantin_ascii.py` — sumber program yang sama, versi `.py` untuk dites lokal.
+- `Kelompok 08_kelas 08.ipynb` — notebook untuk dikumpulkan (dijalankan di Colab).
 
 ## Cara Pakai
 
@@ -33,7 +32,9 @@ kosong terbanyak. Ketik `exit` untuk berhenti.
 
 ## Kelompok
 
-**Kelompok 08**
+**Kelompok 8**
 
-- [Nama] / [NPM] / bagian: class `Cafeteria` dan method-methodnya
-- [Nama] / [NPM] / bagian: input, loop utama, dan tampilan ASCII berwarna
+- AISYAH AZZAHRAH PUTRIYASA / 2606792655 / Bagian: [belum diisi]
+- DIAN HABIB MUSYADDAD / 2506645011 / Bagian: [belum diisi]
+- Calvin Wirathama Katoroy / 2306242395 / Bagian: [belum diisi]
+- MUHAMMAD BINTANG BERYLIANDRI / 2606792850 / Bagian: [belum diisi]
