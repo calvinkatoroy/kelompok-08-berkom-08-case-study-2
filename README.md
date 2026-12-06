@@ -34,6 +34,8 @@ kosong terbanyak. Ketik `exit` untuk berhenti.
 
 **Kelompok 8**
 
+**Dosen Pengampu:** Junivan Sulistianto, Ph.D.
+
 Notebook dipecah menjadi 4 bagian kode, satu per anggota, supaya pembagian tugas terlihat jelas (lihat `Kelompok 08_kelas 08.ipynb`):
 
 - AISYAH AZZAHRAH PUTRIYASA / 2606792655 / Bagian 1: Setup & Struktur Data (`__init__`, konstanta, Sub-CPMK 7, 10)
