@@ -34,7 +34,9 @@ kosong terbanyak. Ketik `exit` untuk berhenti.
 
 **Kelompok 8**
 
-- AISYAH AZZAHRAH PUTRIYASA / 2606792655 / Bagian: [belum diisi]
-- DIAN HABIB MUSYADDAD / 2506645011 / Bagian: [belum diisi]
-- Calvin Wirathama Katoroy / 2306242395 / Bagian: [belum diisi]
-- MUHAMMAD BINTANG BERYLIANDRI / 2606792850 / Bagian: [belum diisi]
+Notebook dipecah menjadi 4 bagian kode, satu per anggota, supaya pembagian tugas terlihat jelas (lihat `Kelompok 08_kelas 08.ipynb`):
+
+- AISYAH AZZAHRAH PUTRIYASA / 2606792655 / Bagian 1: Setup & Struktur Data (`__init__`, konstanta, Sub-CPMK 7, 10)
+- DIAN HABIB MUSYADDAD / 2506645011 / Bagian 2: Validasi & Logika Perhitungan (`toggle_table`, `count_occupancy`, `find_best_zone`, Sub-CPMK 5, 6, 9)
+- Calvin Wirathama Katoroy / 2306242395 / Bagian 3: Tampilan Output (`print_ascii_grid`, `print_zone_table`, `print_status`, Sub-CPMK 5, 6, 8)
+- MUHAMMAD BINTANG BERYLIANDRI / 2606792850 / Bagian 4: Program Utama & Perulangan (instansiasi object, `while is_running`, Sub-CPMK 8, 10)
